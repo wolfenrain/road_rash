@@ -1,3 +1,3 @@
 # road_rash
 
-Road Rash (1996) clone made with Flutter & Flame.
+Concept implementation of a Road Rash (1996) clone, made with Flutter & Flame.

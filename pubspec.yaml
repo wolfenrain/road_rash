@@ -1,5 +1,5 @@
 name: road_rash
-description: Road Rash (1996) clone made with Flutter & Flame.
+description: Concept implementation of a Road Rash (1996) clone, made with Flutter & Flame.
 publish_to: 'none'
 version: 0.1.0
 
